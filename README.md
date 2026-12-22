@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/SanskarCodes/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/SanskarCodes/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/SanskarCodes/DSA/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/SanskarCodes/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SanskarCodes/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SanskarCodes/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/SanskarCodes/DSA/tree/master/0088-merge-sorted-array) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/SanskarCodes/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/SanskarCodes/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/SanskarCodes/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/SanskarCodes/DSA/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/SanskarCodes/DSA/tree/master/0130-surrounded-regions) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SanskarCodes/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/SanskarCodes/DSA/tree/master/0542-01-matrix) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/SanskarCodes/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/SanskarCodes/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/SanskarCodes/DSA/tree/master/0020-valid-parentheses) |
+| [0079-word-search](https://github.com/SanskarCodes/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/SanskarCodes/DSA/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/SanskarCodes/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/SanskarCodes/DSA/tree/master/0205-isomorphic-strings) |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/SanskarCodes/DSA/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/SanskarCodes/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/SanskarCodes/DSA/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/SanskarCodes/DSA/tree/master/0110-balanced-binary-tree) |
@@ -464,5 +468,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/SanskarCodes/DSA/tree/master/0039-combination-sum) |
+| [0079-word-search](https://github.com/SanskarCodes/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/SanskarCodes/DSA/tree/master/0131-palindrome-partitioning) |
 <!---LeetCode Topics End-->
